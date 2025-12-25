@@ -1,0 +1,10 @@
+- List là một danh sách các phần tử được sắp xếp theo thứ tự, có thể thay đổi giá trị và cho phép chứa các phần tử trùng lặp.
+- Cú pháp: List được bao quanh bởi dấu ngoặc vuông [], các phần tử cách nhau bằng dấu ,
+- Đặc điểm của List: 
+    - Có thứ tự: Các phần tử có vị trí xác định, khi thêm phần tử mới, phần tử đó sẽ nằm ở cuối list
+    - Có thể thay đổi: Có thể thêm, sửa, xóa phần tử sau khi đã tạo list
+    - Đa dạng kiểu dữ liệu: 1 list có thể chứa số, chuỗi, boolean hoặc 1 list khác
+- Truy cập phần tử:
+    - Index dương (từ trái qua phải): 0 là phần tử đầu tiên
+    - Index âm (từ phải qua trái): -1 là phần tử cuối cùng
+- Cẩn thận với phép gán list (phép gán list gắn liền với tham chiếu)
